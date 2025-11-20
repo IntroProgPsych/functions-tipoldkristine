@@ -10,3 +10,7 @@
 # Output: 25
 
 # Write your code here:
+number = int(input("Input: "))
+def greet(n):
+    return n * n
+print("Output:", greet(number))

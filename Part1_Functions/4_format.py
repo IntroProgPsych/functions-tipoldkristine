@@ -3,3 +3,8 @@
 # Ask the user for their name and print the returned message.
     
 # Write your code here:
+
+name = input("Enter your name: ")
+def greet_person(name):
+    return f"Hello, {name}!"
+print(greet_person(name))

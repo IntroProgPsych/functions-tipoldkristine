@@ -19,3 +19,21 @@
 # Keep input() outside the functions.
 
 # Write your code here:
+
+score = float(input("Enter the score: "))
+def calculate_grade(score):
+    if score >= 90:
+        return "A"
+    elif score >= 80:
+        return "B"
+    elif score >= 70:
+        return "C"
+    elif score >= 60:
+        return "D"
+    else:
+        return "F"
+def display_report(score, grade):
+    print("Score:", score)
+    print("Grade:", grade)
+grade = calculate_grade(score)
+display_report(score, grade)
